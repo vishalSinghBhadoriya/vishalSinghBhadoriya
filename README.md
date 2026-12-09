@@ -32,9 +32,9 @@ Property discovery with search, comparison, interactive floor plans and financia
 
 ### VELOCITY — Interactive Automotive Experience
 
-Immersive automotive website featuring 3D vehicle visualization and an interactive vehicle configurator.
+Immersive automotive website featuring interactive vehicle visualization, a configurable studio and performance comparisons.
 
-**Stack:** React, TypeScript, Three.js, GSAP
+**Stack:** React, TypeScript, Zustand, GSAP, Motion
 
 [Source code](https://github.com/vishalSinghBhadoriya/velocity) · [Live demo](https://vishalsinghbhadoriya.github.io/velocity/)
 
@@ -42,7 +42,7 @@ Immersive automotive website featuring 3D vehicle visualization and an interacti
 
 Mobile repair and e-commerce experience featuring real-time repair cost estimation.
 
-**Stack:** React, TypeScript, Redux Toolkit, GSAP
+**Stack:** React, TypeScript, Zustand, GSAP, Three.js
 
 [Source code](https://github.com/vishalSinghBhadoriya/reboot) · [Live demo](https://vishalsinghbhadoriya.github.io/reboot/)
 
