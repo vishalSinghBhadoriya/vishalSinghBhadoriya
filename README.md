@@ -1,29 +1,69 @@
-# Hi, I'm Vishal Bhadoriya 👋
+# Vishal Bhadoriya
 
-**Frontend Developer (React.js)** based in Indore, India
+### Frontend Developer | React.js & TypeScript
 
-I build responsive, interactive web applications with React.js and TypeScript, with a focus on clean code, performance, and smooth user experience. I also enjoy creating animations and 3D web experiences.
+Frontend developer with 2.5+ years of experience building responsive, interactive web applications. I focus on reusable component architecture, state management, REST API integration, performance optimization and engaging user experiences.
 
-🌐 **Portfolio:** [vishalsinghbhadoriya.github.io/developer-portfolio](https://vishalsinghbhadoriya.github.io/developer-portfolio/)
-💼 **LinkedIn:** [vishal-singh-bhadoriya](https://linkedin.com/in/vishal-singh-bhadoriya)
-📧 **Email:** vishalbhadoriya9765@gmail.com
+Based in Indore, India · Open to frontend and React.js developer opportunities.
 
-## 🛠 Tech Stack
+[Portfolio](https://vishalsinghbhadoriya.github.io/developer-portfolio/) · [LinkedIn](https://linkedin.com/in/vishal-singh-bhadoriya) · [Email](mailto:vishalbhadoriya9765@gmail.com)
 
-- **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3
-- **Frontend:** React.js, Tailwind CSS, React Router
-- **State and Data:** Redux Toolkit, Context API, TanStack Query, Axios
-- **Animation and 3D:** GSAP, ScrollTrigger, Three.js, Framer Motion
-- **Tools:** Git, GitHub, GitHub Actions, Vite
+## Technical Skills
 
-## 🚀 Featured Projects
+![Core frontend skills](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,redux,vite,git,github,threejs)
 
-| Project | Description | Tech | Live |
-|---|---|---|---|
-| **HABITAT** | Real estate marketplace with property search, comparison, interactive floor plans, and financial calculators | React, TypeScript, Redux Toolkit, TanStack Query, GSAP | [Demo](https://vishalsinghbhadoriya.github.io/habitat-real-estate/) |
-| **VELOCITY** | Immersive automotive website with 3D vehicle visualizations and a vehicle configurator | React, TypeScript, Three.js, GSAP | [Demo](https://vishalsinghbhadoriya.github.io/velocity/) |
-| **REBOOT** | Mobile repair and e-commerce platform with a real-time repair cost estimator | React, TypeScript, Redux Toolkit, GSAP | [Demo](https://vishalsinghbhadoriya.github.io/reboot/) |
+| Area | Technologies |
+| --- | --- |
+| Frontend | React.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS |
+| State & data | Redux Toolkit, Context API, TanStack Query, Axios |
+| Routing | React Router |
+| Animation & 3D | GSAP, ScrollTrigger, Three.js, Framer Motion |
+| Developer tools | Git, GitHub, GitHub Actions, Vite |
 
-## 📫 Let's Connect
+## Featured Projects
 
-I'm open to frontend developer opportunities. Feel free to reach out by email or LinkedIn.
+### HABITAT — Real Estate Marketplace
+
+Property discovery with search, comparison, interactive floor plans and financial calculators.
+
+**Stack:** React, TypeScript, Redux Toolkit, TanStack Query, GSAP
+
+[Source code](https://github.com/vishalSinghBhadoriya/habitat-real-estate) · [Live demo](https://vishalsinghbhadoriya.github.io/habitat-real-estate/)
+
+### VELOCITY — Interactive Automotive Experience
+
+Immersive automotive website featuring 3D vehicle visualization and an interactive vehicle configurator.
+
+**Stack:** React, TypeScript, Three.js, GSAP
+
+[Source code](https://github.com/vishalSinghBhadoriya/velocity) · [Live demo](https://vishalsinghbhadoriya.github.io/velocity/)
+
+### REBOOT — Mobile Repair & Retail Platform
+
+Mobile repair and e-commerce experience featuring real-time repair cost estimation.
+
+**Stack:** React, TypeScript, Redux Toolkit, GSAP
+
+[Source code](https://github.com/vishalSinghBhadoriya/reboot) · [Live demo](https://vishalsinghbhadoriya.github.io/reboot/)
+
+### TaskSphere — SaaS Dashboard
+
+Production-style dashboard featuring protected routes, CRUD operations, debounced search, pagination and analytics.
+
+**Stack:** React, Redux Toolkit, Tailwind CSS, Axios, Chart.js
+
+[Source code](https://github.com/vishalSinghBhadoriya/tasksphere) · [Live demo](https://tasksphere-sigma.vercel.app/)
+
+## Engineering Focus
+
+- Modular and reusable React components
+- Client and server state management
+- REST API integration and error handling
+- Responsive interfaces and frontend performance
+- Interactive animations and 3D web experiences
+
+## Professional Background
+
+Frontend Developer at JMBliss IT Solutions · MCA graduate
+
+I'm interested in building maintainable frontend applications and solving practical engineering problems with modern web technologies.
